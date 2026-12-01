@@ -1,0 +1,68 @@
+{
+  "name": "DayMoon",
+  "path": "/daymoon",
+  "sections": [
+    {
+      "type": "website",
+      "title": "daymoon",
+      "description": "DayMoon offers phone theft protection, combining an app with a 24/7 human response center. Learn why crivo ventures invested.",
+      "context": null,
+      "favicon": "https://decoims.com/crivoventures/5c2f3ca1-0216-428c-b870-6ab51147053b/b9765b16_b9765b16-9dd5-4247-9358-82ce2160f122.png",
+      "__resolveType": "deco-sites/std/sections/SEO.tsx"
+    },
+    {
+      "__resolveType": "Cookie Default"
+    },
+    {
+      "alt": "logo",
+      "logo": "https://decoims.com/crivoventures/baa10b1b-9246-406e-ae98-fb678bb10f36/123c659f_123c659f-4e8b-4db3-8d19-a1c1e1ff6396.png",
+      "linkLogo": "/",
+      "__resolveType": "site/sections/Header/Header.tsx"
+    },
+    {
+      "link": {
+        "href": "/",
+        "label": "back"
+      },
+      "logo": {
+        "src": "https://decoims.com/crivoventures/2026/11/f6137eac-cd8a-4d0d-a903-05285219fe80-daymoon-logo.png",
+        "label": "daymoon",
+        "width": 240,
+        "height": 56.6
+      },
+      "image": {
+        "src": "https://decoims.com/crivoventures/2026/11/9c2997a7-7f44-4c77-bf79-9e5ac293fb75-time-daymoon.png",
+        "label": "team daymoon",
+        "width": 492.86,
+        "height": 328.57
+      },
+      "newAbout": {
+        "title": "why did we invest in DayMoon?",
+        "content": "<p class=\"preFade fadeIn\"><br></p><p class=\"preFade fadeIn\">Our decision to invest in DayMoon rests on three pillars: a team built for this problem, a large market served only by scattered and little-known solutions, and a clear path to scale through companies that handle sensitive information. Phone theft is part of everyday life in Brazil: according to the Brazilian Public Security Forum (FBSP), around 13.9 million people had their phone stolen in the last twelve months. This is the market DayMoon is entering. The company reduces the damage caused by phone theft by combining an app that locks sensitive apps, such as banking, whenever the phone is away from trusted locations, with a 24/7 human response center that acts on the victim's behalf right after the theft: locking the device, contacting each bank and carrier and warning family members against follow-up scams.</p><p class=\"preFade fadeIn\"><br></p><p class=\"preFade fadeIn\">The first pillar is the team. Tackling phone theft requires security, partnerships and technology, and DayMoon has all three. Daniel Rozemberg brings years of hands-on security experience, including six years as Head of Security at FISESP, the Jewish Federation of São Paulo, and designs the response protocol at the core of the product. Gabriel Koziner has already built and scaled a company, and leads the partnerships that will drive DayMoon's growth. CTO Daniel Vofchuk founded a software house and has built real-time tracking systems, the kind of fast and reliable technology that post-theft response depends on.</p><p class=\"preFade fadeIn\"><br></p><p class=\"preFade fadeIn\">The second pillar is the market. The fear is widespread: in a 2026 survey by Datafolha and FBSP, nearly 8 in 10 Brazilians said they fear having their phone stolen. Solutions do exist, but they are scattered and little known. Apple and Samsung offer theft protection features that few people know about or turn on, the federal government runs the Celular Seguro program to block stolen devices, and phone insurance covers only about 4% of the devices in use, according to the National Federation of General Insurance (FenSeg). Each of them addresses part of the problem, but none covers it end to end, and none has become something phone users know and adopt naturally. That is the gap DayMoon wants to fill.</p><p class=\"preFade fadeIn\"><br></p><p class=\"preFade fadeIn\">The third pillar is how DayMoon can scale. The company is starting by selling directly to consumers, but we believe its biggest growth path runs through companies. Many professionals work on their personal phones, which hold client emails, documents and conversations. For law firms, consultancies and other businesses that handle sensitive information, a stolen phone is not only a problem for the employee but a risk to their clients' confidentiality and to the firm's reputation. By offering DayMoon to their teams, these companies protect both. The model has international precedent: in 2018, Allstate paid US$525 million for InfoArmor, an identity protection service distributed as an employee benefit.</p><p class=\"preFade fadeIn\"><br></p><p class=\"preFade fadeIn\">Every year, millions of Brazilians lose their phone and, with it, access to their money, their accounts, their personal data and their peace of mind. DayMoon acts on both sides of the problem: before a theft, with practices such as hiding banking apps and setting up trusted zones, and above all after it, with someone who acts for the victim when it matters most. We believe this team can make DayMoon the standard for phone theft protection in Brazil and, from there, grow into a broader personal security company. We are proud to be part of that journey.</p>"
+      },
+      "newDetails": {
+        "founders": [
+          {
+            "founderName": "Daniel Rozemberg",
+            "founderLink": "https://www.linkedin.com/in/daniel-rozemberg/"
+          },
+          {
+            "founderName": "Gabriel Koziner",
+            "founderLink": "https://www.linkedin.com/in/gabrielkoziner/"
+          }
+        ],
+        "companyInfo": "Phone theft protection that combines an app with a 24/7 human response center acting on the victim's behalf.",
+        "websiteLink": {
+          "link": "https://daymoon.com.br/",
+          "external": true
+        },
+        "yearInvestment": "2026"
+      },
+      "__resolveType": "site/sections/Main/NewAbout.tsx"
+    }
+  ],
+  "seo": {
+    "__resolveType": "website/sections/Seo/SeoV2.tsx"
+  },
+  "__resolveType": "website/pages/Page.tsx"
+}
