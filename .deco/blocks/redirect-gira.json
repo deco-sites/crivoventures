@@ -1,0 +1,8 @@
+{
+  "redirect": {
+    "from": "/gira",
+    "to": "/zax",
+    "type": "permanent"
+  },
+  "__resolveType": "website/loaders/redirect.ts"
+}

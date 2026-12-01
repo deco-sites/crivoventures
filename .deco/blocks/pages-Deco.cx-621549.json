@@ -4,12 +4,11 @@
   "sections": [
     {
       "type": "website",
-      "title": "deco.cx — crivo ventures",
+      "title": "deco.cx",
+      "description": "deco.cx is a digital experience platform for building high-performance ecommerce storefronts. Learn why crivo ventures invested.",
       "context": null,
       "favicon": "https://decoims.com/crivoventures/5c2f3ca1-0216-428c-b870-6ab51147053b/b9765b16_b9765b16-9dd5-4247-9358-82ce2160f122.png",
-      "__resolveType": "deco-sites/std/sections/SEO.tsx",
-      "titleTemplate": "%s",
-      "descriptionTemplate": "%s"
+      "__resolveType": "deco-sites/std/sections/SEO.tsx"
     },
     {
       "__resolveType": "Cookie Default"
