@@ -5,8 +5,8 @@
       "url": "/agroforte",
       "image": "https://decoims.com/crivoventures/2026/11/a418b2cf-e288-4d75-9792-d13e64bbf7d2-logo-agroforte-cor.png",
       "label": "agroforte",
-      "width": 134.9,
-      "height": 54.9,
+      "width": 151.1,
+      "height": 61.5,
       "opacityValue": "!opacity-50",
       "ativarEscalaDeCinza": true
     },
@@ -23,16 +23,16 @@
       "url": "/daymoon",
       "image": "https://decoims.com/crivoventures/2026/11/f6137eac-cd8a-4d0d-a903-05285219fe80-daymoon-logo.png",
       "label": "daymoon",
-      "width": 177.1,
-      "height": 41.8,
+      "width": 159.4,
+      "height": 37.6,
       "opacityValue": "!opacity-30",
       "ativarEscalaDeCinza": true
     },
     {
       "image": "https://decoims.com/crivoventures/2026/11/3b594646-4f3c-4ef5-8250-0bc364000462-logo-deco-cor.png",
       "label": "Deco",
-      "width": 125.1,
-      "height": 37.8,
+      "width": 140.1,
+      "height": 42.3,
       "url": "/deco",
       "opacityValue": "!opacity-50",
       "ativarEscalaDeCinza": true
@@ -41,16 +41,16 @@
       "url": "/dinerama",
       "image": "https://decoims.com/crivoventures/2026/11/d3296629-437a-4404-ab77-8144fa5f3d6b-logo-dinerama-cor.png",
       "label": "dinerama",
-      "width": 168.3,
-      "height": 44.0,
+      "width": 185.1,
+      "height": 48.4,
       "opacityValue": "!opacity-50",
       "ativarEscalaDeCinza": true
     },
     {
       "image": "https://decoims.com/crivoventures/2026/11/52763894-0f12-48cd-bd3c-00d60e60323e-logo-innerai-cor.png",
       "label": "Inner Ai",
-      "width": 173.1,
-      "height": 42.8,
+      "width": 155.8,
+      "height": 38.5,
       "url": "/inner-ai",
       "ativarEscalaDeCinza": true,
       "opacityValue": "!opacity-30"
@@ -68,8 +68,8 @@
       "url": "/liquid",
       "image": "https://decoims.com/crivoventures/2fb9aa41-dc14-48a4-902f-2f9b5d0c56b5/Liquid.png",
       "label": "Liquid",
-      "width": 149.7,
-      "height": 49.4,
+      "width": 134.7,
+      "height": 44.5,
       "opacityValue": "!opacity-30",
       "ativarEscalaDeCinza": true
     },
@@ -78,9 +78,9 @@
       "image": "https://decoims.com/crivoventures/2026/11/46dff68a-571d-4449-a033-970bd787c82a-logo-nuvia-recortado.png",
       "label": "nuvia",
       "opacityValue": "!opacity-30",
-      "height": 39.1,
+      "height": 35.2,
       "ativarEscalaDeCinza": true,
-      "width": 180
+      "width": 162.0
     },
     {
       "url": "/revi",
@@ -111,8 +111,8 @@
     },
     {
       "opacityValue": "!opacity-30",
-      "width": 167.8,
-      "height": 33.9,
+      "width": 151.0,
+      "height": 30.5,
       "image": "https://decoims.com/crivoventures/2026/12/c3a9e820-a953-422c-bd62-4d15dbaffced-logo-zarv-roxo-recortado.png",
       "label": "zarv",
       "url": "/zarv",
@@ -120,8 +120,8 @@
     },
     {
       "opacityValue": "!opacity-50",
-      "width": 114.0,
-      "height": 43.8,
+      "width": 102.6,
+      "height": 39.4,
       "ativarEscalaDeCinza": true,
       "image": "https://decoims.com/crivoventures/2026/12/524f808f-8ead-4a74-a823-aa940e5571fe-logo-zax-recortado.png",
       "label": "zax",
