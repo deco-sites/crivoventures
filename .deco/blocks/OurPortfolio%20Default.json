@@ -12,10 +12,10 @@
     },
     {
       "url": "/datamint",
-      "image": "https://decoims.com/crivoventures/2026/11/ab602100-73e2-4ef8-b800-6edea0977c40-logo-datamint-cor.png",
+      "image": "https://decoims.com/crivoventures/2026/12/670b7ea2-b8fc-4193-a9c9-7e17ca62d2f8-logo-datamint-recortado.png",
       "label": "datamint",
       "width": 180,
-      "height": 26.8,
+      "height": 24.2,
       "opacityValue": "!opacity-100",
       "ativarEscalaDeCinza": true
     },
@@ -84,10 +84,10 @@
     },
     {
       "url": "/revi",
-      "image": "https://decoims.com/crivoventures/2026/11/a07a6385-8a49-41b5-805b-8e7b7a60df88-logo-revi-cor.png",
+      "image": "https://decoims.com/crivoventures/2026/12/b4261b47-8421-46b7-b21f-fddaa3d2f4f8-logo-revi-recortado.png",
       "label": "Revi",
-      "width": 143.3,
-      "height": 44.4,
+      "width": 138.9,
+      "height": 39.4,
       "opacityValue": "!opacity-50",
       "ativarEscalaDeCinza": true
     },
@@ -120,10 +120,10 @@
     },
     {
       "opacityValue": "!opacity-50",
-      "width": 115.9,
-      "height": 43.4,
+      "width": 114.0,
+      "height": 43.8,
       "ativarEscalaDeCinza": true,
-      "image": "https://decoims.com/crivoventures/2026/11/d5d03ee7-1983-4a41-a604-684978179e95-logo-zax-cor.png",
+      "image": "https://decoims.com/crivoventures/2026/12/524f808f-8ead-4a74-a823-aa940e5571fe-logo-zax-recortado.png",
       "label": "zax",
       "url": "/zax"
     }
