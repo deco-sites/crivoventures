@@ -2,10 +2,10 @@
   "imports": {
     "deco-sites/start/": "./",
     "deco-sites/std/": "https://cdn.jsdelivr.net/gh/deco-sites/std@1.26.8/",
-    "$live/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.199.0/",
+    "$live/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.221.1/",
     "$store/": "./",
-    "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.199.0/",
-    "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.153.0/",
+    "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.221.1/",
+    "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.171.0/",
     "$fresh/": "https://deno.land/x/fresh@1.7.3/",
     "preact": "npm:preact@10.23.1",
     "preact-render-to-string": "npm:preact-render-to-string@6.4.2",
@@ -16,9 +16,9 @@
     "daisyui": "npm:daisyui@3.9.2",
     "site/": "./",
     "https://esm.sh/*preact-render-to-string@6.3.1": "npm:preact-render-to-string@6.4.2",
-    "@deco/deco": "jsr:@deco/deco@1.199.0",
+    "@deco/deco": "jsr:@deco/deco@1.221.1",
     "@deco/durable": "jsr:@deco/durable@0.5.3",
-    "@deco/dev": "jsr:@deco/dev@1.199.0",
+    "@deco/dev": "jsr:@deco/dev@1.221.1",
     "@std/http": "https://esm.sh/jsr/@std/http@1.1.0",
     "@std/http/": "https://esm.sh/jsr/@std/http@1.1.0/",
     "@std/encoding": "jsr:@std/encoding",
@@ -65,7 +65,9 @@
     "preview": "deno run -A main.ts",
     "dev": "deno run -A --env --unstable-kv --unstable-hmr dev.ts",
     "reload": "deno cache -r https://deco.cx/run",
-    "validate": "deno run -A https://deco.cx/validate"
+    "validate": "deno run -A https://deco.cx/validate",
+    "worker:build": "deno eval 'import \"@deco/deco/scripts/workerd\"' -- build",
+    "worker:dev": "deno eval 'import \"@deco/deco/scripts/workerd\"' -- dev"
   },
   "githooks": {
     "pre-commit": "check"

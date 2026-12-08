@@ -73,3 +73,7 @@ deno.lock
 .config.json
 # Fresh build directory
 _fresh/
+
+# Cloudflare Worker (wrangler)
+.wrangler/
+.dev.vars
