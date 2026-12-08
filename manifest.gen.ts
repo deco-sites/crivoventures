@@ -4,6 +4,7 @@
 
 import * as $$$$$$$$$$$0 from "./apps/decohub.ts";
 import * as $$$$$$$$$$$1 from "./apps/site.ts";
+import * as $$$$$$10 from "./sections/Cache/PageCache.tsx";
 import * as $$$$$$0 from "./sections/Footer/Footer.tsx";
 import * as $$$$$$1 from "./sections/Header/Header.tsx";
 import * as $$$$$$2 from "./sections/Main/About.tsx";
@@ -17,6 +18,7 @@ import * as $$$$$$9 from "./sections/Theme.tsx";
 
 const manifest = {
   "sections": {
+    "site/sections/Cache/PageCache.tsx": $$$$$$10,
     "site/sections/Footer/Footer.tsx": $$$$$$0,
     "site/sections/Header/Header.tsx": $$$$$$1,
     "site/sections/Main/About.tsx": $$$$$$2,

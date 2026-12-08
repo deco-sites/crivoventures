@@ -8,7 +8,11 @@
     "titleTemplate": "%s | crivo ventures",
     "descriptionTemplate": "%s"
   },
-  "global": [],
+  "global": [
+    {
+      "__resolveType": "site/sections/Cache/PageCache.tsx"
+    }
+  ],
   "routes": [
     {
       "__resolveType": "website/loaders/pages.ts"
